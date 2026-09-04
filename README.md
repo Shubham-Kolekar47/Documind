@@ -67,7 +67,7 @@ DocuMind can be useful for:
 * Provides quick access to relevant information
 * Makes complex documents easier to understand
 * Improves productivity through AI-assisted document analysis
-* Provides an interactive way to communicate with documents
+* Provides an interactive way to communicate with documents.
 
 ## 🔮 Future Enhancements
 
